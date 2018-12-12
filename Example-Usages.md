@@ -27,6 +27,8 @@ Output:
 $ SimpleRawDataValidated(statusValidated=null, first_nameValidated=Jane, last_nameValidated=Doe)
 ```
 
+***
+
 # Nested Data Class Validation
 Raw Data Class:
 ```kotlin
